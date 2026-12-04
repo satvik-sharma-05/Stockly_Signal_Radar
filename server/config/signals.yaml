@@ -1,0 +1,186 @@
+signals:
+  - id: material_shortages
+    name: Material shortages disrupt production
+    strength: Very high
+    weight: 5
+    keywords:
+      - material shortage
+      - parts shortage
+      - component shortage
+      - supply disruption
+    stockly_modules:
+      - Supplier Intelligence
+      - Shortage Alerts
+
+  - id: excess_and_shortages
+    name: Excess inventory and shortages coexist
+    strength: Very high
+    weight: 5
+    keywords:
+      - excess inventory
+      - overstock and shortage
+      - inventory imbalance
+    stockly_modules:
+      - Dashboard
+      - Planning Engine
+
+  - id: safety_stock_review
+    name: Safety stock and lead times reviewed periodically
+    strength: Very high
+    weight: 5
+    keywords:
+      - safety stock
+      - lead time review
+      - reorder point
+    stockly_modules:
+      - Planning Engine
+
+  - id: supplier_delays_investigation
+    name: Supplier delays require manual investigation
+    strength: Very high
+    weight: 5
+    keywords:
+      - supplier delay
+      - chase past-due
+      - expedite
+      - premium freight
+    stockly_modules:
+      - Supplier Intelligence
+
+  - id: pfep_kanban
+    name: PFEP or Kanban implementation
+    strength: Very high
+    weight: 5
+    keywords:
+      - PFEP
+      - Kanban
+      - two-bin
+      - point-of-use
+    stockly_modules:
+      - Planning Engine
+
+  - id: inventory_reduction_mandate
+    name: Inventory reduction mandate without service compromise
+    strength: Very high
+    weight: 5
+    keywords:
+      - reduce inventory
+      - inventory turns
+      - working capital
+      - inventory optimization
+    stockly_modules:
+      - Dashboard
+      - Planning Engine
+
+  - id: manual_shortage_reports
+    name: Manual daily shortage reports
+    strength: High
+    weight: 4
+    keywords:
+      - shortage report
+      - hot list
+      - short parts
+      - daily shortage
+    stockly_modules:
+      - Dashboard
+
+  - id: emergency_purchases
+    name: Emergency purchases / expediting
+    strength: High
+    weight: 4
+    keywords:
+      - emergency purchase
+      - expedite
+      - rush order
+    stockly_modules:
+      - Supplier Intelligence
+
+  - id: date_discrepancies
+    name: Confirmed dates differ from requested dates
+    strength: High
+    weight: 4
+    keywords:
+      - date discrepancy
+      - promise date
+      - requested vs confirmed
+    stockly_modules:
+      - Supplier Intelligence
+
+  - id: schedule_revisions
+    name: Frequent production schedule revisions
+    strength: High
+    weight: 4
+    keywords:
+      - schedule revision
+      - production reschedule
+      - frequent changes
+    stockly_modules:
+      - Planning Engine
+
+  - id: product_variety
+    name: Increasing product variety
+    strength: High
+    weight: 4
+    keywords:
+      - product variety
+      - SKU proliferation
+      - increasing complexity
+    stockly_modules:
+      - Planning Engine
+
+  - id: hiring_difficulty
+    name: Difficulty hiring experienced planners
+    strength: Medium-high
+    weight: 3
+    keywords:
+      - material planner
+      - supply chain planner
+      - production planner
+    stockly_modules:
+      - Dashboard
+
+  - id: knowledge_concentration
+    name: Knowledge concentrated in a few employees
+    strength: Medium-high
+    weight: 3
+    keywords:
+      - tribal knowledge
+      - key person risk
+      - knowledge transfer
+    stockly_modules:
+      - Dashboard
+
+  - id: erp_modernization
+    name: ERP modernization
+    strength: Conditional
+    weight: 1
+    keywords:
+      - ERP implementation
+      - ERP upgrade
+      - system modernization
+    stockly_modules:
+      - Integration
+
+  - id: ai_initiative
+    name: Corporate AI initiative
+    strength: Low
+    weight: 0.5
+    keywords:
+      - AI initiative
+      - artificial intelligence
+      - machine learning
+    stockly_modules:
+      - Dashboard
+
+icp_filters:
+  naics_codes:
+    - 31  # Manufacturing
+    - 32  # Manufacturing
+    - 33  # Manufacturing
+  countries:
+    - US
+    - USA
+    - United States
+  employee_range:
+    min: 50
+    max: 5000

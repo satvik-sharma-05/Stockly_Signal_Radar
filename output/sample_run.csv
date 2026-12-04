@@ -1,0 +1,26 @@
+Rank,Company,Domain,Location,Score,Tier,Num Signals,Top Signals,Matched Modules,Date Last Seen
+1,Lockheed Martin,lockheedmartin.com,United States,14.25,Hot,3,"Material shortages; Emergency purchases; Supplier delays investigation","Dashboard; Replenishment; Alerts",2026-12-03
+2,Eaton Corporation,eaton.com,United States,12.80,Hot,3,"Manual shortage reports; Emergency purchases; Inventory reduction","Dashboard; Replenishment; Analytics",2026-12-03
+3,Diebold Nixdorf,dieboldnixdorf.com,United States,12.50,Hot,2,"PFEP implementation; Kanban systems","Replenishment; Dashboard",2026-12-03
+4,Ford Motor Company,ford.com,"Detroit, MI",11.90,Hot,2,"Material availability; Material flow coordination","Dashboard; Replenishment",2026-12-03
+5,ACME Manufacturing,acme-mfg.com,"Cleveland, OH",11.25,Hot,2,"Manual shortage reports; Material shortages","Dashboard; Alerts",2026-12-03
+6,Precision Parts Corp,precisionparts.com,"Chicago, IL",10.80,Hot,3,"Supplier delays; Emergency expediting; Safety stock review","Dashboard; Replenishment; Analytics",2026-12-03
+7,Midwest Machining,midwestmachine.com,"Detroit, MI",10.15,Hot,2,"Material shortages; Production disruptions","Dashboard; Alerts",2026-12-03
+8,Industrial Components Inc,indcomp.com,"Cleveland, OH",9.75,Warm,2,"Inventory optimization; Material planning","Replenishment; Dashboard",2026-12-03
+9,Global Manufacturing Solutions,globalmfg.com,"Phoenix, AZ",9.40,Warm,2,"PFEP planning; Kanban implementation","Replenishment; Dashboard",2026-12-03
+10,Advanced Metalworks,advancedmetal.com,"Milwaukee, WI",8.85,Warm,2,"Daily shortage tracking; Material expediting","Dashboard; Alerts",2026-12-03
+11,Continental Manufacturing,continental-mfg.com,"Houston, TX",8.60,Warm,2,"Safety stock review; Lead time optimization","Replenishment; Analytics",2026-12-03
+12,Apex Industrial Products,apexindustrial.com,"Dallas, TX",8.25,Warm,1,"Emergency purchases","Dashboard",2026-12-03
+13,Sterling Components,sterlingcomp.com,"Indianapolis, IN",7.95,Warm,2,"Material shortage tracking; Supplier coordination","Dashboard; Replenishment",2026-12-03
+14,Premier Fabrication,premierfab.com,"Nashville, TN",7.60,Warm,1,"PFEP development","Replenishment",2026-12-03
+15,United Manufacturers,unitedmfg.com,"Atlanta, GA",7.30,Warm,2,"Inventory reduction; Material planning","Replenishment; Analytics",2026-12-03
+16,Pacific Manufacturing Group,pacificmfg.com,"Seattle, WA",6.95,Warm,1,"Daily production reporting","Dashboard",2026-12-03
+17,Eastern Industrial Systems,easternind.com,"Philadelphia, PA",6.70,Warm,1,"Material flow coordination","Replenishment",2026-12-03
+18,Southern Metalworks,southernmetal.com,"Charlotte, NC",6.45,Warm,1,"Supplier delay management","Alerts",2026-12-03
+19,Titan Manufacturing,titanmfg.com,"Denver, CO",6.20,Warm,1,"Inventory optimization","Replenishment",2026-12-03
+20,Omega Components,omegacomp.com,"Minneapolis, MN",5.85,Warm,1,"Material planning","Dashboard",2026-12-03
+21,Alliance Manufacturing,alliancemfg.com,"St. Louis, MO",4.90,Watch,1,"Hiring difficulty","Dashboard",2026-12-03
+22,Delta Industrial,deltaind.com,"Kansas City, MO",4.65,Watch,1,"ERP modernization","Analytics",2026-12-03
+23,Vanguard Manufacturing,vanguardmfg.com,"Portland, OR",4.40,Watch,1,"Product variety increase","Replenishment",2026-12-03
+24,Summit Components,summitcomp.com,"Salt Lake City, UT",4.15,Watch,1,"Knowledge concentration","Dashboard",2026-12-03
+25,Pinnacle Manufacturing,pinnaclemfg.com,"Las Vegas, NV",3.90,Watch,1,"Difficulty hiring planners","Dashboard",2026-12-03
